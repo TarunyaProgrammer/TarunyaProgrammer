@@ -102,11 +102,11 @@ Active contributor and mentor across 25+ open-source repositories. Core contribu
 ### ✦ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#33](https://github.com/EncrypterParv/Finora/pull/33) in [EncrypterParv/Finora](https://github.com/EncrypterParv/Finora)
-2. 💪 Opened PR [#33](https://github.com/EncrypterParv/Finora/pull/33) in [EncrypterParv/Finora](https://github.com/EncrypterParv/Finora)
-3. ❌ Merged PR [#32](https://github.com/EncrypterParv/Finora/pull/32) in [EncrypterParv/Finora](https://github.com/EncrypterParv/Finora)
-4. 💪 Opened PR [#32](https://github.com/EncrypterParv/Finora/pull/32) in [EncrypterParv/Finora](https://github.com/EncrypterParv/Finora)
-5. ❌ Merged PR [#2](https://github.com/TarunyaProgrammer/FinSOL2/pull/2) in [TarunyaProgrammer/FinSOL2](https://github.com/TarunyaProgrammer/FinSOL2)
+1. 🔒 Closed issue [#70](https://github.com/niharika-mente/DevEvent_Tracker/issues/70) in [niharika-mente/DevEvent_Tracker](https://github.com/niharika-mente/DevEvent_Tracker)
+2. 🗣 Commented on [#744](https://github.com/c2siorg/Webiu/issues/744) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
+3. ❌ Closed PR [#744](https://github.com/c2siorg/Webiu/pull/744) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
+4. 🔒 Closed issue [#728](https://github.com/c2siorg/Webiu/issues/728) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
+5. 🗣 Commented on [#759](https://github.com/c2siorg/Webiu/issues/759) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
 <!--END_SECTION:activity-->
 
 ---
