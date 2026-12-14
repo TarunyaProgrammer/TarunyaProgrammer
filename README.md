@@ -102,11 +102,11 @@ Active contributor and mentor across 25+ open-source repositories. Core contribu
 ### ✦ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#70](https://github.com/niharika-mente/DevEvent_Tracker/issues/70) in [niharika-mente/DevEvent_Tracker](https://github.com/niharika-mente/DevEvent_Tracker)
-2. 🗣 Commented on [#744](https://github.com/c2siorg/Webiu/issues/744) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
-3. ❌ Closed PR [#744](https://github.com/c2siorg/Webiu/pull/744) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
-4. 🔒 Closed issue [#728](https://github.com/c2siorg/Webiu/issues/728) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
-5. 🗣 Commented on [#759](https://github.com/c2siorg/Webiu/issues/759) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
+1. ❌ Assigned PR [#765](https://github.com/c2siorg/Webiu/pull/765) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
+2. 🗣 Commented on [#764](https://github.com/c2siorg/Webiu/issues/764) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
+3. 🗣 Commented on [#764](https://github.com/c2siorg/Webiu/issues/764) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
+4. 🔒 Closed issue [#761](https://github.com/c2siorg/Webiu/issues/761) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
+5. 🔒 Unassigned issue [#761](https://github.com/c2siorg/Webiu/issues/761) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
 <!--END_SECTION:activity-->
 
 ---
