@@ -102,11 +102,11 @@ Active contributor and mentor across 25+ open-source repositories. Core contribu
 ### ✦ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Assigned PR [#765](https://github.com/c2siorg/Webiu/pull/765) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
-2. 🗣 Commented on [#764](https://github.com/c2siorg/Webiu/issues/764) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
-3. 🗣 Commented on [#764](https://github.com/c2siorg/Webiu/issues/764) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
-4. 🔒 Closed issue [#761](https://github.com/c2siorg/Webiu/issues/761) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
-5. 🔒 Unassigned issue [#761](https://github.com/c2siorg/Webiu/issues/761) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
+1. ❌ Closed PR [#22](https://github.com/TarunyaProgrammer/Dynamic_Island/pull/22) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
+2. ❌ Closed PR [#21](https://github.com/TarunyaProgrammer/Dynamic_Island/pull/21) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
+3. ❌ Closed PR [#20](https://github.com/TarunyaProgrammer/Dynamic_Island/pull/20) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
+4. ❌ Closed PR [#19](https://github.com/TarunyaProgrammer/Dynamic_Island/pull/19) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
+5. ❌ Closed PR [#18](https://github.com/TarunyaProgrammer/Dynamic_Island/pull/18) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
 <!--END_SECTION:activity-->
 
 ---
