@@ -102,11 +102,11 @@ Active contributor and mentor across 25+ open-source repositories. Core contribu
 ### ✦ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#23](https://github.com/TarunyaProgrammer/Dynamic_Island/issues/23) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
-2. ❌ Merged PR [#1](https://github.com/itzshikharofficial12/truerole/pull/1) in [itzshikharofficial12/truerole](https://github.com/itzshikharofficial12/truerole)
-3. 💪 Opened PR [#1](https://github.com/itzshikharofficial12/truerole/pull/1) in [itzshikharofficial12/truerole](https://github.com/itzshikharofficial12/truerole)
-4. ❌ Assigned PR [#776](https://github.com/c2siorg/Webiu/pull/776) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
-5. ❌ Assigned PR [#769](https://github.com/c2siorg/Webiu/pull/769) in [c2siorg/Webiu](https://github.com/c2siorg/Webiu)
+1. ❌ Merged PR [#5](https://github.com/itzshikharofficial12/truerole/pull/5) in [itzshikharofficial12/truerole](https://github.com/itzshikharofficial12/truerole)
+2. ❌ Labeled PR [#5](https://github.com/itzshikharofficial12/truerole/pull/5) in [itzshikharofficial12/truerole](https://github.com/itzshikharofficial12/truerole)
+3. ❌ Assigned PR [#5](https://github.com/itzshikharofficial12/truerole/pull/5) in [itzshikharofficial12/truerole](https://github.com/itzshikharofficial12/truerole)
+4. 💪 Opened PR [#5](https://github.com/itzshikharofficial12/truerole/pull/5) in [itzshikharofficial12/truerole](https://github.com/itzshikharofficial12/truerole)
+5. ❌ Merged PR [#4](https://github.com/itzshikharofficial12/truerole/pull/4) in [itzshikharofficial12/truerole](https://github.com/itzshikharofficial12/truerole)
 <!--END_SECTION:activity-->
 
 ---
