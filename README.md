@@ -102,11 +102,11 @@ Active contributor and mentor across 25+ open-source repositories. Core contribu
 ### ✦ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#5](https://github.com/itzshikharofficial12/truerole/pull/5) in [itzshikharofficial12/truerole](https://github.com/itzshikharofficial12/truerole)
-2. ❌ Labeled PR [#5](https://github.com/itzshikharofficial12/truerole/pull/5) in [itzshikharofficial12/truerole](https://github.com/itzshikharofficial12/truerole)
-3. ❌ Assigned PR [#5](https://github.com/itzshikharofficial12/truerole/pull/5) in [itzshikharofficial12/truerole](https://github.com/itzshikharofficial12/truerole)
-4. 💪 Opened PR [#5](https://github.com/itzshikharofficial12/truerole/pull/5) in [itzshikharofficial12/truerole](https://github.com/itzshikharofficial12/truerole)
-5. ❌ Merged PR [#4](https://github.com/itzshikharofficial12/truerole/pull/4) in [itzshikharofficial12/truerole](https://github.com/itzshikharofficial12/truerole)
+1. ❌ Closed PR [#32](https://github.com/TarunyaProgrammer/Dynamic_Island/pull/32) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
+2. ❌ Closed PR [#26](https://github.com/TarunyaProgrammer/Dynamic_Island/pull/26) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
+3. 🔒 Labeled issue [#379](https://github.com/fossasia/member/issues/379) in [fossasia/member](https://github.com/fossasia/member)
+4. ❗ Opened issue [#379](https://github.com/fossasia/member/issues/379) in [fossasia/member](https://github.com/fossasia/member)
+5. ❌ Merged PR [#5](https://github.com/itzshikharofficial12/truerole/pull/5) in [itzshikharofficial12/truerole](https://github.com/itzshikharofficial12/truerole)
 <!--END_SECTION:activity-->
 
 ---
