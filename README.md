@@ -102,11 +102,11 @@ Active contributor and mentor across 25+ open-source repositories. Core contribu
 ### ✦ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Assigned PR [#15](https://github.com/itzshikharofficial12/truerole/pull/15) in [itzshikharofficial12/truerole](https://github.com/itzshikharofficial12/truerole)
-2. ❌ Merged PR [#113](https://github.com/TarunyaProgrammer/Dynamic_Island/pull/113) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
-3. 💪 Opened PR [#113](https://github.com/TarunyaProgrammer/Dynamic_Island/pull/113) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
-4. ❌ Merged PR [#111](https://github.com/TarunyaProgrammer/Dynamic_Island/pull/111) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
-5. ❌ Merged PR [#110](https://github.com/TarunyaProgrammer/Dynamic_Island/pull/110) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
+1. 🔒 Assigned issue [#91](https://github.com/TarunyaProgrammer/Dynamic_Island/issues/91) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
+2. 🔒 Assigned issue [#58](https://github.com/TarunyaProgrammer/Dynamic_Island/issues/58) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
+3. ❌ Assigned PR [#15](https://github.com/itzshikharofficial12/truerole/pull/15) in [itzshikharofficial12/truerole](https://github.com/itzshikharofficial12/truerole)
+4. ❌ Merged PR [#113](https://github.com/TarunyaProgrammer/Dynamic_Island/pull/113) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
+5. 💪 Opened PR [#113](https://github.com/TarunyaProgrammer/Dynamic_Island/pull/113) in [TarunyaProgrammer/Dynamic_Island](https://github.com/TarunyaProgrammer/Dynamic_Island)
 <!--END_SECTION:activity-->
 
 ---
